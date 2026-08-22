@@ -1,0 +1,2474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AYAAN TECH | Graphic Design & Digital Services</title>
+
+    <meta name="description"
+        content="AYAAN TECH - Graphic Designing, Printing, Passport Size Pictures, Online Applications, PVC Cards, Visiting Cards, T-Shirt Designs, Banners, Pamphlets and Panaflex Printing in Nawa Killi, Quetta.">
+
+    <style>
+        /* ================================
+           GLOBAL
+        ================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f5f8;
+            color: #111;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* ================================
+           COLORS
+        ================================= */
+
+        :root {
+            --navy: #071b3a;
+            --dark-navy: #031126;
+            --red: #d90429;
+            --black: #111111;
+            --white: #ffffff;
+            --light: #f3f5f8;
+            --gray: #666;
+            --border: #ddd;
+        }
+
+        /* ================================
+           TOP BAR
+        ================================= */
+
+        .top-bar {
+            background: var(--black);
+            color: white;
+            padding: 8px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        .top-bar a {
+            color: white;
+        }
+
+        .top-bar a:hover {
+            color: #ff304f;
+        }
+
+        /* ================================
+           HEADER
+        ================================= */
+
+        header {
+            background: linear-gradient(135deg, #071b3a, #0b2e63);
+            color: white;
+            padding: 25px 6%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        /* LOGO */
+
+        .logo {
+            text-align: center;
+            flex: 1;
+        }
+
+        .logo h1 {
+            font-size: 42px;
+            font-weight: 900;
+            letter-spacing: 5px;
+
+            color: white;
+
+            -webkit-text-stroke: 1.5px #d90429;
+
+            text-shadow:
+                3px 3px 0 #000,
+                0 0 10px rgba(255, 255, 255, 0.25);
+        }
+
+        .logo p {
+            font-size: 13px;
+            letter-spacing: 4px;
+            color: #ddd;
+            margin-top: -5px;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            flex: 2;
+            display: flex;
+            justify-content: flex-end;
+            gap: 22px;
+        }
+
+        nav a {
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff304f;
+        }
+
+        /* ================================
+           HERO
+        ================================= */
+
+        .hero {
+            min-height: 600px;
+
+            background:
+                linear-gradient(rgba(3, 17, 38, 0.88),
+                    rgba(7, 27, 58, 0.92));
+
+            display: flex;
+            align-items: center;
+            padding: 80px 6%;
+            color: white;
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            width: 100%;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-text h2 {
+            font-size: 55px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero-text h2 span {
+            color: #ff304f;
+        }
+
+        .hero-text p {
+            font-size: 19px;
+            color: #e5e5e5;
+            max-width: 750px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 25px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-red {
+            background: var(--red);
+            color: white;
+        }
+
+        .btn-red:hover {
+            background: #a80020;
+            transform: translateY(-3px);
+        }
+
+        .btn-white {
+            background: white;
+            color: var(--navy);
+        }
+
+        .btn-white:hover {
+            background: #ddd;
+            transform: translateY(-3px);
+        }
+
+        /* HERO SIDE BOX */
+
+        .hero-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(8px);
+        }
+
+        .hero-card h3 {
+            color: #ff304f;
+            margin-bottom: 15px;
+            font-size: 25px;
+        }
+
+        .hero-card p {
+            color: #eee;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+        /* ================================
+           SECTION
+        ================================= */
+
+        section {
+            padding: 80px 6%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 38px;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .section-title h2 span {
+            color: var(--red);
+        }
+
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* ================================
+           ABOUT
+        ================================= */
+
+        .about {
+            background: white;
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 30px;
+            color: var(--navy);
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .about-list {
+            margin-top: 20px;
+        }
+
+        .about-list li {
+            list-style: none;
+            padding: 8px 0;
+            font-weight: bold;
+        }
+
+        .about-list li::before {
+            content: "✓";
+            color: var(--red);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .about-box {
+            background: var(--navy);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 10px 10px 0 var(--red);
+        }
+
+        .about-box h3 {
+            color: white;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        /* ================================
+           SERVICES
+        ================================= */
+
+        .services {
+            background: #f3f5f8;
+        }
+
+        .services-grid {
+            max-width: 1400px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-top {
+            background: var(--navy);
+            color: white;
+            padding: 25px;
+        }
+
+        .service-top h3 {
+            font-size: 22px;
+        }
+
+        .service-top .number {
+            color: #ff304f;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .service-body {
+            padding: 25px;
+        }
+
+        .service-body p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .price {
+            color: var(--red);
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+
+        .service-btn {
+            display: block;
+            text-align: center;
+            background: var(--black);
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .service-btn:hover {
+            background: var(--red);
+        }
+
+        /* ================================
+           FEATURE SERVICES
+        ================================= */
+
+        .featured {
+            background: white;
+        }
+
+        .feature-grid {
+            max-width: 1300px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            padding: 35px;
+            border-radius: 12px;
+            border-top: 5px solid var(--red);
+            background: #f8f8f8;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        /* ================================
+           PORTFOLIO
+        ================================= */
+
+        .portfolio {
+            background: #f3f5f8;
+        }
+
+        .portfolio-category {
+            max-width: 1400px;
+            margin: 0 auto 60px;
+        }
+
+        .portfolio-category h3 {
+            font-size: 28px;
+            color: var(--navy);
+            border-left: 5px solid var(--red);
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .portfolio-item {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .portfolio-item:hover {
+            transform: scale(1.03);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* ================================
+           HOW TO ORDER
+        ================================= */
+
+        .order {
+            background: var(--navy);
+            color: white;
+        }
+
+        .order .section-title h2 {
+            color: white;
+        }
+
+        .order .section-title p {
+            color: #ddd;
+        }
+
+        .order-grid {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .order-step {
+            text-align: center;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+        }
+
+        .step-number {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: var(--red);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .order-step h3 {
+            margin-bottom: 8px;
+        }
+
+        .order-step p {
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        /* ================================
+           PAYMENT
+        ================================= */
+
+        .payment {
+            background: white;
+        }
+
+        .payment-container {
+            max-width: 1000px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .payment-card {
+            padding: 35px;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+        }
+
+        .payment-card h3 {
+            color: var(--navy);
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .payment-card strong {
+            color: var(--red);
+        }
+
+        /* ================================
+           CONTACT
+        ================================= */
+
+        .contact {
+            background: #f3f5f8;
+        }
+
+        .contact-container {
+            max-width: 1400px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 35px;
+        }
+
+        .map {
+            background: white;
+            min-height: 450px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 450px;
+            border: 0;
+        }
+
+        .contact-card {
+            background: var(--navy);
+            color: white;
+            padding: 35px;
+            border-radius: 12px;
+        }
+
+        .contact-card h3 {
+            font-size: 28px;
+            color: white;
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 22px;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            min-width: 42px;
+            height: 42px;
+            background: var(--red);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+        }
+
+        .contact-item h4 {
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        .contact-item p,
+        .contact-item a {
+            color: white;
+            font-size: 15px;
+        }
+
+        .contact-item a:hover {
+            color: #ff304f;
+        }
+
+        /* ================================
+           ASK / WHATSAPP
+        ================================= */
+
+        .ask-section {
+            background: white;
+            text-align: center;
+        }
+
+        .ask-box {
+            max-width: 850px;
+            margin: auto;
+            background: var(--navy);
+            color: white;
+            padding: 50px;
+            border-radius: 15px;
+        }
+
+        .ask-box h2 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .ask-box p {
+            color: #ddd;
+            margin-bottom: 25px;
+        }
+
+        /* ================================
+           FOOTER
+        ================================= */
+
+        footer {
+            background: #030b18;
+            color: white;
+            padding: 45px 6% 20px;
+        }
+
+        .footer-container {
+            max-width: 1300px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        footer h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        footer h3 span {
+            color: var(--red);
+        }
+
+        footer p,
+        footer a {
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #222;
+            margin-top: 35px;
+            padding-top: 20px;
+            color: #777;
+            font-size: 13px;
+        }
+
+        /* ================================
+           FLOATING WHATSAPP
+        ================================= */
+
+        .whatsapp {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+
+            width: 60px;
+            height: 60px;
+
+            background: #25D366;
+            color: white;
+
+            border-radius: 50%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 28px;
+            font-weight: bold;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+
+            z-index: 9999;
+        }
+
+        .whatsapp:hover {
+            transform: scale(1.1);
+        }
+
+        /* ================================
+           BACK TO TOP
+        ================================= */
+
+        .back-top {
+            position: fixed;
+            left: 25px;
+            bottom: 25px;
+
+            width: 45px;
+            height: 45px;
+
+            background: var(--red);
+            color: white;
+
+            border-radius: 5px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 20px;
+
+            z-index: 999;
+        }
+
+        /* ================================
+           RESPONSIVE
+        ================================= */
+
+        @media (max-width: 1100px) {
+
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .portfolio-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .hero-text h2 {
+                font-size: 45px;
+            }
+
+        }
+
+        @media (max-width: 900px) {
+
+            .header-container {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .order-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .top-bar {
+                flex-direction: column;
+                gap: 5px;
+                text-align: center;
+            }
+
+            header {
+                position: relative;
+            }
+
+            .logo h1 {
+                font-size: 32px;
+            }
+
+            nav {
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+
+            .hero {
+                padding: 60px 5%;
+            }
+
+            .hero-text h2 {
+                font-size: 38px;
+            }
+
+            .hero-text p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 55px 5%;
+            }
+
+            .section-title h2 {
+                font-size: 30px;
+            }
+
+            .services-grid,
+            .feature-grid,
+            .portfolio-grid,
+            .order-grid,
+            .payment-container {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-item img {
+                height: 250px;
+            }
+
+            .ask-box {
+                padding: 30px 20px;
+            }
+
+            .ask-box h2 {
+                font-size: 28px;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================================
+         TOP BAR
+    ================================= -->
+
+    <div class="top-bar">
+
+        <div>
+            📍 Kabir Market, First Stop, Nawa Killi, Quetta
+        </div>
+
+        <div>
+            📞 <a href="tel:03452814602">0345-2814602</a>
+            &nbsp; | &nbsp;
+            ✉️ <a href="mailto:ayaantech11@gmail.com">
+                ayaantech11@gmail.com
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- ================================
+         HEADER
+    ================================= -->
+
+    <header>
+
+        <div class="header-container">
+
+            <div class="logo">
+
+                <h1>AYAAN TECH</h1>
+
+                <p>
+                    GRAPHIC DESIGN • PRINTING • DIGITAL SERVICES
+                </p>
+
+            </div>
+
+
+            <nav>
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About</a>
+
+                <a href="#services">Services</a>
+
+                <a href="#portfolio">Portfolio</a>
+
+                <a href="#order">How To Order</a>
+
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================================
+         HERO
+    ================================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-container">
+
+            <div class="hero-text">
+
+                <h2>
+                    Your Complete
+                    <span>Digital & Printing</span>
+                    Solution
+                </h2>
+
+                <p>
+                    Welcome to AYAAN TECH. We provide professional
+                    graphic designing, passport size pictures,
+                    color printing, photocopy, online admission
+                    and job applications, PVC cards, visiting cards,
+                    banners, pamphlets, panaflex printing,
+                    T-Shirt designing and many other digital services.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a href="#services" class="btn btn-red">
+                        View Services
+                    </a>
+
+                    <a href="#contact" class="btn btn-white">
+                        Contact Us
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-card">
+
+                <h3>AYAAN TECH</h3>
+
+                <p>
+                    ✔ Professional Graphic Designing
+                </p>
+
+                <p>
+                    ✔ Quality Printing Services
+                </p>
+
+                <p>
+                    ✔ Online Applications
+                </p>
+
+                <p>
+                    ✔ Passport Size Pictures
+                </p>
+
+                <p>
+                    ✔ PVC & Student Cards
+                </p>
+
+                <p>
+                    ✔ Banners & Panaflex
+                </p>
+
+                <p>
+                    ✔ Fast & Reliable Service
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         ABOUT
+    ================================= -->
+
+    <section class="about" id="about">
+
+        <div class="section-title">
+
+            <h2>
+                About <span>AYAAN TECH</span>
+            </h2>
+
+            <p>
+                Your trusted partner for graphic design,
+                printing and digital services.
+            </p>
+
+        </div>
+
+
+        <div class="about-container">
+
+
+            <div class="about-text">
+
+                <h3>
+                    Professional Digital Services
+                </h3>
+
+                <p>
+                    AYAAN TECH provides a wide range of professional
+                    digital and printing services for students,
+                    businesses, organizations and individuals.
+                </p>
+
+                <p>
+                    From graphic designing and passport photographs
+                    to online applications, printing, PVC cards,
+                    banners and T-Shirt designs, we provide
+                    convenient services under one roof.
+                </p>
+
+
+                <ul class="about-list">
+
+                    <li>Professional Graphic Designing</li>
+
+                    <li>High Quality Printing</li>
+
+                    <li>Online Admission Applications</li>
+
+                    <li>Online Job Applications</li>
+
+                    <li>Passport Size Pictures</li>
+
+                    <li>PVC & Student Cards</li>
+
+                    <li>Business & Visiting Cards</li>
+
+                    <li>Banner & Panaflex Printing</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="about-box">
+
+                <h3>
+                    Why Choose Us?
+                </h3>
+
+                <p>
+                    We focus on quality, reasonable prices,
+                    professional design and customer satisfaction.
+                </p>
+
+                <br>
+
+                <p>
+                    Whether you need a single passport picture,
+                    a complete business design, an online application
+                    or a large printing order, AYAAN TECH is ready
+                    to help.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         SERVICES
+    ================================= -->
+
+    <section class="services" id="services">
+
+        <div class="section-title">
+
+            <h2>
+                Our <span>Services & Prices</span>
+            </h2>
+
+            <p>
+                Professional services at affordable prices.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+            <!-- SERVICE 1 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 01
+                    </div>
+
+                    <h3>
+                        Graphic Designing
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Logo, social media posts, business cards,
+                        flyers, brochures and other professional
+                        graphic designs.
+                    </p>
+
+                    <div class="price">
+                        Starting Rs. 300/-
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 2 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 02
+                    </div>
+
+                    <h3>
+                        Passport Size Picture
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Professional passport size pictures
+                        with white or blue background.
+                    </p>
+
+                    <div class="price">
+                        Rs. 100/-
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 3 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 03
+                    </div>
+
+                    <h3>
+                        Online Apply
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Online applications for admissions,
+                        jobs, tests and other online forms.
+                    </p>
+
+                    <div class="price">
+                        Rs. 150/-
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Apply Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 4 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 04
+                    </div>
+
+                    <h3>
+                        PVC Card
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Quality PVC cards including student,
+                        employee, membership and identification cards.
+                    </p>
+
+                    <div class="price">
+                        Rs. 150/-
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 5 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 05
+                    </div>
+
+                    <h3>
+                        Visiting Card
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Professional business and visiting card
+                        designing and printing.
+                    </p>
+
+                    <div class="price">
+                        Rs. 150/-
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 6 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 06
+                    </div>
+
+                    <h3>
+                        Color Printing
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        High quality color printing for documents,
+                        pictures and promotional materials.
+                    </p>
+
+                    <div class="price">
+                        Rs. 30/- +
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 7 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 07
+                    </div>
+
+                    <h3>
+                        Photocopy
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Black and white photocopy service
+                        for documents and papers.
+                    </p>
+
+                    <div class="price">
+                        Rs. 10/- +
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 8 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 08
+                    </div>
+
+                    <h3>
+                        Banner Design
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Attractive banners for shops,
+                        businesses, events and social media.
+                    </p>
+
+                    <div class="price">
+                        Rs. 200/- +
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 9 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 09
+                    </div>
+
+                    <h3>
+                        Pamphlet Design
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Promotional pamphlets and flyers
+                        for businesses and organizations.
+                    </p>
+
+                    <div class="price">
+                        Rs. 200/- +
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 10 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 10
+                    </div>
+
+                    <h3>
+                        Panaflex Printing
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Large format panaflex printing for
+                        shops, events and advertising.
+                    </p>
+
+                    <div class="price">
+                        Contact Us
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Get Price
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 11 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 11
+                    </div>
+
+                    <h3>
+                        T-Shirt Design
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Custom T-Shirt designs for businesses,
+                        teams, schools and events.
+                    </p>
+
+                    <div class="price">
+                        Starting Rs. 300/-
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 12 -->
+
+            <div class="service-card">
+
+                <div class="service-top">
+
+                    <div class="number">
+                        SERVICE 12
+                    </div>
+
+                    <h3>
+                        Letter Head
+                    </h3>
+
+                </div>
+
+                <div class="service-body">
+
+                    <p>
+                        Professional company and organization
+                        letterhead designing.
+                    </p>
+
+                    <div class="price">
+                        Starting Rs. 300/-
+                    </div>
+
+                    <a href="#contact" class="service-btn">
+                        Order Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         FEATURED SERVICES
+    ================================= -->
+
+    <section class="featured">
+
+        <div class="section-title">
+
+            <h2>
+                Complete <span>Business Solutions</span>
+            </h2>
+
+            <p>
+                Everything you need for your personal,
+                educational and business requirements.
+            </p>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🎨</div>
+
+                <h3>
+                    Graphic Design
+                </h3>
+
+                <p>
+                    Logos, banners, social media posts,
+                    brochures, flyers, business cards
+                    and professional marketing materials.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🖨️</div>
+
+                <h3>
+                    Printing Services
+                </h3>
+
+                <p>
+                    Color printing, photocopy, letterheads,
+                    pamphlets, cards, banners and panaflex.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">💻</div>
+
+                <h3>
+                    Online Applications
+                </h3>
+
+                <p>
+                    Admissions, jobs, tests and other
+                    online applications handled professionally.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         PORTFOLIO
+    ================================= -->
+
+    <section class="portfolio" id="portfolio">
+
+        <div class="section-title">
+
+            <h2>
+                Our <span>Portfolio</span>
+            </h2>
+
+            <p>
+                Some examples of our previous design work.
+            </p>
+
+        </div>
+
+
+
+        <!-- LETTER HEAD -->
+
+        <div class="portfolio-category">
+
+            <h3>
+                Letter Head Designs
+            </h3>
+
+            <div class="portfolio-grid">
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Letter HEads (7).jpg"
+                        alt="AYAAN TECH Letter Head Design 7">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Letter HEads (1).jpg"
+                        alt="AYAAN TECH Letter Head Design 1">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Letter HEads (2).jpg"
+                        alt="AYAAN TECH Letter Head Design 2">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Letter HEads (3).jpg"
+                        alt="AYAAN TECH Letter Head Design 3">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Letter HEads (4).jpg"
+                        alt="AYAAN TECH Letter Head Design 4">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Letter HEads (5).jpg"
+                        alt="AYAAN TECH Letter Head Design 5">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Letter HEads (6).jpg"
+                        alt="AYAAN TECH Letter Head Design 6">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- VISITING CARDS -->
+
+        <div class="portfolio-category">
+
+            <h3>
+                Visiting Card Designs
+            </h3>
+
+            <div class="portfolio-grid">
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Visitinge card (3).jpg"
+                        alt="AYAAN TECH Visiting Card 3">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Visitinge card (4).jpg"
+                        alt="AYAAN TECH Visiting Card 4">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Visitinge card (5).jpg"
+                        alt="AYAAN TECH Visiting Card 5">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Visitinge card (6).jpg"
+                        alt="AYAAN TECH Visiting Card 6">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Visitinge card (1).jpg"
+                        alt="AYAAN TECH Visiting Card 1">
+
+                </div>
+
+
+                <div class="portfolio-item">
+
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\Visitinge card (2).jpg"
+                        alt="AYAAN TECH Visiting Card 2">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- T SHIRT DESIGNS -->
+
+        <div class="portfolio-category">
+
+            <h3>
+                T-Shirt Designs
+            </h3>
+
+            <div class="portfolio-grid">
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (14).jpg" alt="T-Shirt Design 14">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (1).jpg" alt="T-Shirt Design 1">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (2).jpg" alt="T-Shirt Design 2">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (3).jpg" alt="T-Shirt Design 3">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (4).jpg" alt="T-Shirt Design 4">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (5).jpg" alt="T-Shirt Design 5">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (6).jpg" alt="T-Shirt Design 6">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (7).jpg" alt="T-Shirt Design 7">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (8).jpg" alt="T-Shirt Design 8">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (9).jpg" alt="T-Shirt Design 9">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (10).jpg" alt="T-Shirt Design 10">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (11).jpg" alt="T-Shirt Design 11">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (12).jpg" alt="T-Shirt Design 12">
+                </div>
+
+
+                <div class="portfolio-item">
+                    <img src="f:\Ahsan ullah\New folder (3)\Ayaan Tech\T-Shirt Deign (13).jpg" alt="T-Shirt Design 13">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         HOW TO ORDER
+    ================================= -->
+
+    <section class="order" id="order">
+
+        <div class="section-title">
+
+            <h2>
+                How To <span>Order</span>
+            </h2>
+
+            <p>
+                Ordering from AYAAN TECH is simple and easy.
+            </p>
+
+        </div>
+
+
+        <div class="order-grid">
+
+
+            <div class="order-step">
+
+                <div class="step-number">
+                    1
+                </div>
+
+                <h3>
+                    Contact Us
+                </h3>
+
+                <p>
+                    Call or WhatsApp us about the service
+                    you need.
+                </p>
+
+            </div>
+
+
+            <div class="order-step">
+
+                <div class="step-number">
+                    2
+                </div>
+
+                <h3>
+                    Send Details
+                </h3>
+
+                <p>
+                    Send your pictures, documents,
+                    information or design requirements.
+                </p>
+
+            </div>
+
+
+            <div class="order-step">
+
+                <div class="step-number">
+                    3
+                </div>
+
+                <h3>
+                    Payment
+                </h3>
+
+                <p>
+                    Pay online through Bank Transfer
+                    or Easypaisa.
+                </p>
+
+            </div>
+
+
+            <div class="order-step">
+
+                <div class="step-number">
+                    4
+                </div>
+
+                <h3>
+                    Receive Order
+                </h3>
+
+                <p>
+                    Your completed work will be delivered
+                    or made available for collection.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         PAYMENT
+    ================================= -->
+
+    <section class="payment">
+
+        <div class="section-title">
+
+            <h2>
+                Online <span>Payment</span>
+            </h2>
+
+            <p>
+                After confirming your order, you can pay online.
+            </p>
+
+        </div>
+
+
+        <div class="payment-container">
+
+
+            <div class="payment-card">
+
+                <h3>
+                    🏦 Bank Transfer
+                </h3>
+
+                <p>
+                    <strong>Account Title:</strong>
+                    Muzamil Shah 
+                </p>
+
+                <p>
+                    <strong>Bank:</strong>
+                    Allied Bank Limited 
+                </p>
+
+                <p>
+                    <strong>Account Number:</strong>
+                    A00001211523542
+                </p>
+
+                <p>
+                    <strong>IBAN:</strong>
+                    Add Your IBAN
+                </p>
+
+            </div>
+
+
+            <div class="payment-card">
+
+                <h3>
+                    📱 Easypaisa
+                </h3>
+
+                <p>
+                    <strong>Account Name:</strong>
+                    Syed Muzamil Shah
+                </p>
+
+                <p>
+                    <strong>Easypaisa Number:</strong>
+                    03404617656
+                </p>
+
+                <br>
+
+                <p>
+                    After payment, please send the
+                    payment screenshot on WhatsApp.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         ASK SECTION
+    ================================= -->
+
+    <section class="ask-section">
+
+        <div class="ask-box">
+
+            <h2>
+                Need Something Else?
+            </h2>
+
+            <p>
+                Have a question about a service or price?
+                Ask us directly.
+            </p>
+
+            <a href="https://wa.me/923452814602?text=Hello%20AYAAN%20TECH,%20I%20want%20information%20about%20your%20services."
+                target="_blank" class="btn btn-red">
+
+                Ask on WhatsApp
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         CONTACT
+    ================================= -->
+
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+
+            <h2>
+                Contact <span>AYAAN TECH</span>
+            </h2>
+
+            <p>
+                Visit us, call us or send us a WhatsApp message.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <!-- GOOGLE MAP -->
+
+            <div class="map">
+
+                <iframe src="https://www.google.com/maps?q=Kabir%20Market%20Nawa%20Killi%20Quetta&output=embed"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+
+            <!-- RIGHT SIDE CONTACT -->
+
+            <div class="contact-card">
+
+                <h3>
+                    Contact Information
+                </h3>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📞
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            PHONE
+                        </h4>
+
+                        <a href="tel:03452814602">
+                            0345-2814602
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        ✉
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            EMAIL
+                        </h4>
+
+                        <a href="mailto:ayaantech11@gmail.com">
+                            ayaantech11@gmail.com
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📍
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            ADDRESS
+                        </h4>
+
+                        <p>
+                            Kabir Market,
+                            First Stop,
+                            Nawa Killi,
+                            Quetta
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        💬
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            WHATSAPP
+                        </h4>
+
+                        <a href="https://wa.me/923452814602" target="_blank">
+
+                            Chat on WhatsApp
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        🗺
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            LOCATION
+                        </h4>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Kabir+Market+Nawa+Killi+Quetta"
+                            target="_blank">
+
+                            Open Google Maps
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer>
+
+        <div class="footer-container">
+
+
+            <div>
+
+                <h3>
+                    <span>AYAAN</span> TECH
+                </h3>
+
+                <p>
+                    Professional graphic designing,
+                    printing and digital services in
+                    Nawa Killi, Quetta.
+                </p>
+
+                <br>
+
+                <p>
+                    Quality • Creativity • Reliability
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="#home">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#services">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#portfolio">
+                            Portfolio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    📞 0345-2814602
+                </p>
+
+                <p>
+                    ✉ ayaantech11@gmail.com
+                </p>
+
+                <p>
+                    📍 Kabir Market,
+                    Nawa Killi, Quetta
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 AYAAN TECH.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ================================
+         WHATSAPP BUTTON
+    ================================= -->
+
+    <a class="whatsapp" href="https://wa.me/923452814602" target="_blank" title="Chat on WhatsApp">
+
+        ☎
+
+    </a>
+
+
+
+    <!-- ================================
+         BACK TO TOP
+    ================================= -->
+
+    <a class="back-top" href="#home" title="Back to Top">
+
+        ↑
+
+    </a>
+
+
+</body>
+
+</html>
